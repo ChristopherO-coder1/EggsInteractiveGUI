@@ -1,0 +1,14 @@
+c:\Users\Christopher Overton\EggsInteractiveGUI\bin\Debug\net9.0-windows\EggsInteractiveGUI.exe
+C:\Users\Christopher Overton\EggsInteractiveGUI\bin\Debug\net9.0-windows\EggsInteractiveGUI.deps.json
+C:\Users\Christopher Overton\EggsInteractiveGUI\bin\Debug\net9.0-windows\EggsInteractiveGUI.runtimeconfig.json
+c:\Users\Christopher Overton\EggsInteractiveGUI\bin\Debug\net9.0-windows\EggsInteractiveGUI.dll
+c:\Users\Christopher Overton\EggsInteractiveGUI\bin\Debug\net9.0-windows\EggsInteractiveGUI.pdb
+c:\Users\Christopher Overton\EggsInteractiveGUI\obj\Debug\net9.0-windows\EggsInteractiveGUI.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\Christopher Overton\EggsInteractiveGUI\obj\Debug\net9.0-windows\EggsInteractiveGUI.AssemblyInfoInputs.cache
+c:\Users\Christopher Overton\EggsInteractiveGUI\obj\Debug\net9.0-windows\EggsInteractiveGUI.AssemblyInfo.cs
+c:\Users\Christopher Overton\EggsInteractiveGUI\obj\Debug\net9.0-windows\EggsInteractiveGUI.csproj.CoreCompileInputs.cache
+c:\Users\Christopher Overton\EggsInteractiveGUI\obj\Debug\net9.0-windows\EggsInteractiveGUI.dll
+c:\Users\Christopher Overton\EggsInteractiveGUI\obj\Debug\net9.0-windows\refint\EggsInteractiveGUI.dll
+c:\Users\Christopher Overton\EggsInteractiveGUI\obj\Debug\net9.0-windows\EggsInteractiveGUI.pdb
+C:\Users\Christopher Overton\EggsInteractiveGUI\obj\Debug\net9.0-windows\EggsInteractiveGUI.genruntimeconfig.cache
+C:\Users\Christopher Overton\EggsInteractiveGUI\obj\Debug\net9.0-windows\ref\EggsInteractiveGUI.dll
